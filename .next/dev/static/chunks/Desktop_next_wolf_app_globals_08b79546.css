@@ -1,0 +1,408 @@
+/* [project]/Desktop/next_wolf/app/globals.css [app-client] (css) */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  color: #f5f5f5;
+  background-color: #000;
+  width: 100%;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Open Sans, Helvetica Neue, sans-serif;
+}
+
+main {
+  position: relative;
+}
+
+section {
+  z-index: 2;
+  min-height: 100vh;
+  position: relative;
+}
+
+#canvas-elem:after {
+  content: "";
+  z-index: -1;
+  background-image: url("/background-l.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: 100%;
+  transition: all .3s linear;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+#section-1 {
+  --gap: 5rem;
+  position: relative;
+}
+
+#section-1 nav {
+  justify-content: space-between;
+  align-items: center;
+  padding: 3.5rem 2.5rem 1.5rem;
+  display: flex;
+}
+
+#section-1 nav .nav-elem:nth-child(2) i {
+  color: red;
+}
+
+#section-1 nav svg {
+  width: 100%;
+  max-width: 5rem;
+  height: 100%;
+}
+
+#section-1 .middle {
+  gap: var(--gap);
+  display: flex;
+}
+
+#section-1 .middle .left, #section-1 .middle .right {
+  width: 50%;
+}
+
+#section-1 .middle .left {
+  justify-content: flex-end;
+  align-items: center;
+  padding-block: 7rem;
+  display: flex;
+}
+
+#section-1 .middle h1 {
+  text-align: right;
+  font-size: 5rem;
+  line-height: .8;
+}
+
+#section-1 .bottom {
+  gap: var(--gap);
+  display: flex;
+}
+
+#section-1 .bottom .left, #section-1 .bottom .right {
+  width: 50%;
+}
+
+#section-1 .bottom .right p {
+  font-weight: 200;
+  line-height: 1.5;
+}
+
+#section-1 .first-line {
+  background-color: #ff000065;
+  width: 35rem;
+  height: 1px;
+  position: absolute;
+  transform: rotate(45deg)translate(0, -17rem);
+}
+
+#section-1 .second-line {
+  background-color: #ff000065;
+  width: 10rem;
+  height: 1px;
+  position: absolute;
+  top: 28%;
+  right: 12%;
+  transform: rotate(135deg);
+}
+
+#section-2 .titles {
+  flex-direction: column;
+  margin-block: 10rem;
+  padding-left: 17rem;
+  display: flex;
+}
+
+#section-2 .titles .title {
+  opacity: .3;
+  cursor: pointer;
+  gap: 4rem;
+  padding-block: 2rem;
+  transition: all .3s linear;
+  display: flex;
+}
+
+#section-2 .titles .title h1 {
+  font-size: 4.5rem;
+  font-weight: 100;
+  line-height: 1;
+}
+
+#section-2 .titles .title small {
+  margin-top: .6rem;
+  font-size: .5rem;
+}
+
+#section-2 .titles .title:hover {
+  opacity: 1;
+}
+
+main:has(#section-2 .title:hover) #canvas-elem:after {
+  opacity: 0;
+}
+
+.images {
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+.images img {
+  object-fit: cover;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  transition: all .3s linear;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+main:has(#section-2 .title[img-title="tomorrowland"]:hover) .images #tomorrowland {
+  opacity: 1;
+  background-color: #040718;
+}
+
+main:has(#section-2 .title[img-title="navy-pier"]:hover) .images #navy-pier {
+  opacity: 1;
+  background-color: #040718;
+}
+
+main:has(#section-2 .title[img-title="msi-chicago"]:hover) .images #msi-chicago {
+  opacity: 1;
+  background-color: #040718;
+}
+
+main:has(#section-2 .title[img-title="phone"]:hover) .images #phone {
+  opacity: 1;
+  background-color: #040718;
+}
+
+main:has(#section-2 .title[img-title="kikk"]:hover) .images #kikk {
+  opacity: 1;
+  background-color: #010f5cad;
+}
+
+main:has(#section-2 .title[img-title="kennedy"]:hover) .images #kennedy {
+  opacity: 1;
+  background-color: #040718;
+}
+
+main:has(#section-2 .title[img-title="opera"]:hover) .images #opera {
+  opacity: 1;
+  background-color: #b00404;
+}
+
+@media (max-width: 1024px) {
+  #section-1 {
+    --gap: 3rem;
+  }
+
+  #section-1 nav {
+    padding: 1.5rem;
+    padding-top: 2.5rem;
+  }
+
+  #section-1 nav svg {
+    max-width: 4rem;
+  }
+
+  #section-1 .middle h1 {
+    font-size: 3.5rem;
+  }
+
+  #section-1 .middle .left {
+    padding-block: 5rem;
+  }
+
+  #section-1 .first-line {
+    width: 25rem;
+    transform: rotate(45deg)translate(0, -12rem);
+  }
+
+  #section-1 .second-line {
+    width: 8rem;
+    top: 30%;
+    right: 10%;
+  }
+
+  #section-2 .titles {
+    margin-block: 7rem;
+    padding-left: 10rem;
+  }
+
+  #section-2 .titles .title {
+    gap: 2.5rem;
+    padding-block: 1.5rem;
+  }
+
+  #section-2 .titles .title h1 {
+    font-size: 3.5rem;
+  }
+
+  #section-2 .titles .title small {
+    font-size: .45rem;
+  }
+}
+
+@media (max-width: 768px) {
+  #section-1 {
+    --gap: 2rem;
+  }
+
+  #section-1 nav {
+    padding: 1rem;
+    flex-wrap: wrap;
+    padding-top: 2rem;
+  }
+
+  #section-1 nav svg {
+    max-width: 3rem;
+  }
+
+  #section-1 nav .nav-elem:nth-child(2) {
+    font-size: .8rem;
+  }
+
+  #section-1 .middle {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  #section-1 .middle .left, #section-1 .middle .right {
+    width: 100%;
+  }
+
+  #section-1 .middle .left {
+    padding-block: 3rem;
+    justify-content: flex-start;
+    padding-left: 1.5rem;
+  }
+
+  #section-1 .middle h1 {
+    text-align: left;
+    font-size: 2.5rem;
+  }
+
+  #section-1 .bottom {
+    flex-direction: column;
+    gap: 2rem;
+    padding: 0 1.5rem;
+  }
+
+  #section-1 .bottom .left, #section-1 .bottom .right {
+    width: 100%;
+  }
+
+  #section-1 .bottom .right p {
+    font-size: .9rem;
+  }
+
+  #section-1 .first-line {
+    width: 15rem;
+    transform: rotate(45deg)translate(0, -8rem);
+  }
+
+  #section-1 .second-line {
+    width: 6rem;
+    top: 25%;
+    right: 5%;
+  }
+
+  #section-2 .titles {
+    margin-block: 5rem;
+    padding-left: 2rem;
+    padding-right: 1rem;
+  }
+
+  #section-2 .titles .title {
+    flex-direction: column;
+    gap: .5rem;
+    padding-block: 1.5rem;
+  }
+
+  #section-2 .titles .title h1 {
+    font-size: 2rem;
+  }
+
+  #section-2 .titles .title small {
+    margin-top: .3rem;
+    font-size: .4rem;
+  }
+}
+
+@media (max-width: 480px) {
+  #section-1 nav {
+    padding: .8rem;
+    padding-top: 1.5rem;
+  }
+
+  #section-1 nav svg {
+    max-width: 2.5rem;
+  }
+
+  #section-1 nav .nav-elem:nth-child(2) {
+    font-size: .7rem;
+    display: none;
+  }
+
+  #section-1 .middle .left {
+    padding-block: 2rem;
+    padding-left: 1rem;
+  }
+
+  #section-1 .middle h1 {
+    font-size: 2rem;
+  }
+
+  #section-1 .bottom {
+    padding: 0 1rem;
+  }
+
+  #section-1 .bottom .right p {
+    font-size: .8rem;
+    line-height: 1.4;
+  }
+
+  #section-1 .first-line, #section-1 .second-line {
+    display: none;
+  }
+
+  #section-2 .titles {
+    margin-block: 3rem;
+    padding-left: 1rem;
+    padding-right: .5rem;
+  }
+
+  #section-2 .titles .title {
+    padding-block: 1rem;
+  }
+
+  #section-2 .titles .title h1 {
+    font-size: 1.5rem;
+  }
+
+  #section-2 .titles .title small {
+    font-size: .35rem;
+  }
+}
+
+@media (hover: none) and (pointer: coarse) {
+  #section-2 .titles .title {
+    opacity: .7;
+  }
+
+  #section-2 .titles .title:active {
+    opacity: 1;
+  }
+}
+
+/*# sourceMappingURL=Desktop_next_wolf_app_globals_08b79546.css.map*/

@@ -222,3 +222,229 @@ main:has(#section-2 .title[img-title="opera"]:hover) .images #opera {
     opacity: 1;
     background-color: rgb(176, 4, 4);
 }
+
+/* Responsive Design */
+
+/* Tablet and smaller laptops */
+@media (max-width: 1024px) {
+    #section-1 {
+        --gap: 3rem;
+
+        nav {
+            padding: 1.5rem 1.5rem;
+            padding-top: 2.5rem;
+
+            svg {
+                max-width: 4rem;
+            }
+        }
+
+        .middle {
+            h1 {
+                font-size: 3.5rem;
+            }
+
+            .left {
+                padding-block: 5rem;
+            }
+        }
+
+        .first-line {
+            width: 25rem;
+            transform: rotate(45deg) translate(0, -12rem);
+        }
+
+        .second-line {
+            width: 8rem;
+            top: 30%;
+            right: 10%;
+        }
+    }
+
+    #section-2 {
+        .titles {
+            padding-left: 10rem;
+            margin-block: 7rem;
+
+            .title {
+                gap: 2.5rem;
+                padding-block: 1.5rem;
+
+                h1 {
+                    font-size: 3.5rem;
+                }
+
+                small {
+                    font-size: 0.45rem;
+                }
+            }
+        }
+    }
+}
+
+/* Mobile devices */
+@media (max-width: 768px) {
+    #section-1 {
+        --gap: 2rem;
+
+        nav {
+            padding: 1rem 1rem;
+            padding-top: 2rem;
+            flex-wrap: wrap;
+
+            svg {
+                max-width: 3rem;
+            }
+
+            .nav-elem:nth-child(2) {
+                font-size: 0.8rem;
+            }
+        }
+
+        .middle {
+            flex-direction: column;
+            gap: 2rem;
+
+            .left,
+            .right {
+                width: 100%;
+            }
+
+            .left {
+                justify-content: flex-start;
+                padding-block: 3rem;
+                padding-left: 1.5rem;
+            }
+
+            h1 {
+                font-size: 2.5rem;
+                text-align: left;
+            }
+        }
+
+        .bottom {
+            flex-direction: column;
+            gap: 2rem;
+            padding: 0 1.5rem;
+
+            .left,
+            .right {
+                width: 100%;
+            }
+
+            .right p {
+                font-size: 0.9rem;
+            }
+        }
+
+        .first-line {
+            width: 15rem;
+            transform: rotate(45deg) translate(0, -8rem);
+        }
+
+        .second-line {
+            width: 6rem;
+            top: 25%;
+            right: 5%;
+        }
+    }
+
+    #section-2 {
+        .titles {
+            padding-left: 2rem;
+            padding-right: 1rem;
+            margin-block: 5rem;
+
+            .title {
+                gap: 1.5rem;
+                padding-block: 1.5rem;
+                flex-direction: column;
+                gap: 0.5rem;
+
+                h1 {
+                    font-size: 2rem;
+                }
+
+                small {
+                    font-size: 0.4rem;
+                    margin-top: 0.3rem;
+                }
+            }
+        }
+    }
+}
+
+/* Small mobile devices */
+@media (max-width: 480px) {
+    #section-1 {
+        nav {
+            padding: 0.8rem 0.8rem;
+            padding-top: 1.5rem;
+
+            svg {
+                max-width: 2.5rem;
+            }
+
+            .nav-elem:nth-child(2) {
+                font-size: 0.7rem;
+                display: none;
+            }
+        }
+
+        .middle {
+            .left {
+                padding-block: 2rem;
+                padding-left: 1rem;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+        }
+
+        .bottom {
+            padding: 0 1rem;
+
+            .right p {
+                font-size: 0.8rem;
+                line-height: 1.4;
+            }
+        }
+
+        .first-line,
+        .second-line {
+            display: none;
+        }
+    }
+
+    #section-2 {
+        .titles {
+            padding-left: 1rem;
+            padding-right: 0.5rem;
+            margin-block: 3rem;
+
+            .title {
+                padding-block: 1rem;
+
+                h1 {
+                    font-size: 1.5rem;
+                }
+
+                small {
+                    font-size: 0.35rem;
+                }
+            }
+        }
+    }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+    #section-2 .titles .title {
+        opacity: 0.7;
+    }
+
+    #section-2 .titles .title:active {
+        opacity: 1;
+    }
+}

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Windows/Desktop/next_wolf/app/layout.jsx"],"sourcesContent":["import './globals.css'\r\n\r\nexport const metadata = {\r\n    title: 'Next Wolf Studio',\r\n    description: 'Dog studio creative portfolio with Three.js animations',\r\n}\r\n\r\nexport default function RootLayout({ children }) {\r\n    return (\r\n        <html lang=\"en\">\r\n            <head>\r\n                <link\r\n                    href=\"https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css\"\r\n                    rel=\"stylesheet\"\r\n                />\r\n            </head>\r\n            <body>{children}</body>\r\n        </html>\r\n    )\r\n}\r\n"],"names":[],"mappings":";;;;;;;;;AAEO,MAAM,WAAW;IACpB,OAAO;IACP,aAAa;AACjB;AAEe,SAAS,WAAW,EAAE,QAAQ,EAAE;IAC3C,qBACI,sQAAC;QAAK,MAAK;;0BACP,sQAAC;0BACG,cAAA,sQAAC;oBACG,MAAK;oBACL,KAAI;;;;;;;;;;;0BAGZ,sQAAC;0BAAM;;;;;;;;;;;;AAGnB"}},
+    {"offset": {"line": 53, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Windows/Desktop/next_wolf/node_modules/next/src/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.ts"],"sourcesContent":["module.exports = (\n  require('../../module.compiled') as typeof import('../../module.compiled')\n).vendored['react-rsc']!.ReactJsxDevRuntime\n"],"names":["module","exports","require","vendored","ReactJsxDevRuntime"],"mappings":"AAAAA,OAAOC,OAAO,GACZC,QAAQ,8IACRC,QAAQ,CAAC,YAAY,CAAEC,kBAAkB","ignoreList":[0]}}]
+}
