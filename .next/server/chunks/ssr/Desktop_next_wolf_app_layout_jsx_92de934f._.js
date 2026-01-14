@@ -1,0 +1,3 @@
+module.exports=[89614,a=>{"use strict";var b=a.i(61805);function c({children:a}){return(0,b.jsxs)("html",{lang:"en",children:[(0,b.jsx)("head",{children:(0,b.jsx)("link",{href:"https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css",rel:"stylesheet"})}),(0,b.jsx)("body",{children:a})]})}a.s(["default",()=>c,"metadata",0,{title:"Next Wolf Studio",description:"Dog studio creative portfolio with Three.js animations"}])}];
+
+//# sourceMappingURL=Desktop_next_wolf_app_layout_jsx_92de934f._.js.map
